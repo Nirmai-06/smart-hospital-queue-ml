@@ -1,0 +1,149 @@
+[
+  {
+    "id": "h1",
+    "name": "City General Hospital",
+    "address": "12 MG Road, Chennai",
+    "phone": "+91-44-2233-4455",
+    "lat": 13.0827,
+    "lng": 80.2707,
+    "avgConsultationTime": 10,
+    "currentToken": 12,
+    "totalTokensIssued": 31,
+    "icuBeds": 5,
+    "emergencyBeds": 8,
+    "ambulances": [
+      { "id": "AMB-H1-01", "available": true },
+      { "id": "AMB-H1-02", "available": true },
+      { "id": "AMB-H1-03", "available": false }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 3 },
+      { "name": "Orthopedic",       "available": true, "doctors": 2 },
+      { "name": "Cardiology",       "available": false,"doctors": 0 },
+      { "name": "Emergency",        "available": true, "doctors": 4 }
+    ]
+  },
+  {
+    "id": "h2",
+    "name": "Apollo Specialty Hospital",
+    "address": "78 Anna Salai, Chennai",
+    "phone": "+91-44-2800-9000",
+    "lat": 13.0604,
+    "lng": 80.2496,
+    "avgConsultationTime": 15,
+    "currentToken": 5,
+    "totalTokensIssued": 18,
+    "icuBeds": 12,
+    "emergencyBeds": 15,
+    "ambulances": [
+      { "id": "AMB-H2-01", "available": true },
+      { "id": "AMB-H2-02", "available": true },
+      { "id": "AMB-H2-03", "available": true },
+      { "id": "AMB-H2-04", "available": false },
+      { "id": "AMB-H2-05", "available": true }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 5 },
+      { "name": "Orthopedic",       "available": true, "doctors": 3 },
+      { "name": "Cardiology",       "available": true, "doctors": 2 },
+      { "name": "Emergency",        "available": true, "doctors": 6 }
+    ]
+  },
+  {
+    "id": "h3",
+    "name": "Fortis Malar Hospital",
+    "address": "52 1st Main Road, Adyar",
+    "phone": "+91-44-4229-4229",
+    "lat": 13.0012,
+    "lng": 80.2565,
+    "avgConsultationTime": 12,
+    "currentToken": 28,
+    "totalTokensIssued": 54,
+    "icuBeds": 2,
+    "emergencyBeds": 4,
+    "ambulances": [
+      { "id": "AMB-H3-01", "available": true }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 4 },
+      { "name": "Orthopedic",       "available": false,"doctors": 0 },
+      { "name": "Cardiology",       "available": true, "doctors": 3 },
+      { "name": "Emergency",        "available": true, "doctors": 3 }
+    ]
+  },
+  {
+    "id": "h4",
+    "name": "SIMS Hospital",
+    "address": "1 Jawaharlal Nehru Salai, Vadapalani",
+    "phone": "+91-44-4396-6000",
+    "lat": 13.0524,
+    "lng": 80.2120,
+    "avgConsultationTime": 8,
+    "currentToken": 3,
+    "totalTokensIssued": 9,
+    "icuBeds": 9,
+    "emergencyBeds": 11,
+    "ambulances": [
+      { "id": "AMB-H4-01", "available": true },
+      { "id": "AMB-H4-02", "available": true },
+      { "id": "AMB-H4-03", "available": true },
+      { "id": "AMB-H4-04", "available": true }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 6 },
+      { "name": "Orthopedic",       "available": true, "doctors": 4 },
+      { "name": "Cardiology",       "available": true, "doctors": 2 },
+      { "name": "Emergency",        "available": false,"doctors": 0 }
+    ]
+  },
+  {
+    "id": "h5",
+    "name": "Kauvery Hospital",
+    "address": "199 Luz Church Road, Mylapore",
+    "phone": "+91-44-4000-6000",
+    "lat": 13.0368,
+    "lng": 80.2676,
+    "avgConsultationTime": 11,
+    "currentToken": 7,
+    "totalTokensIssued": 22,
+    "icuBeds": 7,
+    "emergencyBeds": 10,
+    "ambulances": [
+      { "id": "AMB-H5-01", "available": true },
+      { "id": "AMB-H5-02", "available": true },
+      { "id": "AMB-H5-03", "available": false }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 4 },
+      { "name": "Orthopedic",       "available": true, "doctors": 2 },
+      { "name": "Cardiology",       "available": true, "doctors": 3 },
+      { "name": "Emergency",        "available": true, "doctors": 5 }
+    ]
+  },
+  {
+    "id": "h6",
+    "name": "Sri Ramachandra Medical Centre",
+    "address": "No. 1 Ramachandra Nagar, Porur",
+    "phone": "+91-44-4592-8600",
+    "lat": 13.0358,
+    "lng": 80.1575,
+    "avgConsultationTime": 13,
+    "currentToken": 20,
+    "totalTokensIssued": 45,
+    "icuBeds": 15,
+    "emergencyBeds": 20,
+    "ambulances": [
+      { "id": "AMB-H6-01", "available": true },
+      { "id": "AMB-H6-02", "available": true },
+      { "id": "AMB-H6-03", "available": true },
+      { "id": "AMB-H6-04", "available": true },
+      { "id": "AMB-H6-05", "available": false }
+    ],
+    "departments": [
+      { "name": "General Medicine", "available": true, "doctors": 8 },
+      { "name": "Orthopedic",       "available": true, "doctors": 5 },
+      { "name": "Cardiology",       "available": true, "doctors": 4 },
+      { "name": "Emergency",        "available": true, "doctors": 7 }
+    ]
+  }
+]
